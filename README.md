@@ -4,8 +4,10 @@
 [![GitHub Discussions](https://img.shields.io/github/discussions/bsnwgit/cortexarr)](https://github.com/bsnwgit/cortexarr/discussions)
 
 One dashboard for a self-hosted *arr media acquisition pipeline — Seerr,
-Sonarr, Radarr, and your Usenet download client (NZBGet or SABnzbd) —
-instead of tabbing between five admin UIs to find out what's stuck.
+Sonarr, Radarr, and your Usenet download client (NZBGet or SABnzbd) — plus
+Dispatcharr live TV and [ReelHound](https://github.com/bsnwgit/reelhound)
+indexing status, instead of tabbing between admin UIs to find out what's
+stuck.
 
 Cortexarr shows each service's own health, what's downloading and what's
 missing right now, and why things failed, and lets you act on it (approve a
@@ -46,7 +48,7 @@ leaving the page.
   channel's name, number or group; refresh M3U accounts and EPG sources, and
   add, edit or delete them (admins). Signs in with a username and password
   or an API key, your choice per service.
-- **ReelHound** — indexing status for ReelHound (search across a Plex
+- **ReelHound** — indexing status for [ReelHound](https://github.com/bsnwgit/reelhound) (search across a Plex
   library): job counts, pause reason and worker health, with alerts for failed
   jobs and heat problems. Read-only.
 - **Duplicate files** — each Sonarr and Radarr service can look through every
